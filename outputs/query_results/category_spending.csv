@@ -1,0 +1,19 @@
+category,category_group,transactions,total_spent,avg_transaction,pct_of_expenses
+Mortgage & Rent,Housing,21,24754.5,1178.79,39.3
+Home Improvement,Housing,36,19092.87,530.36,30.3
+Groceries,Food & Drink,105,2795.21,26.62,4.4
+Utilities,Bills & Utilities,63,2776.0,44.06,4.4
+Restaurants,Food & Drink,83,2690.77,32.42,4.3
+Shopping,Shopping,60,1973.24,32.89,3.1
+Gas & Fuel,Transport & Auto,52,1715.17,32.98,2.7
+Mobile Phone,Bills & Utilities,21,1680.4,80.02,2.7
+Internet,Bills & Utilities,21,1570.88,74.8,2.5
+Auto Insurance,Transport & Auto,18,1350.0,75.0,2.1
+Electronics & Software,Shopping,4,719.0,179.75,1.1
+Alcohol & Bars,Food & Drink,25,539.13,21.57,0.9
+Haircut,Personal Care,13,378.0,29.08,0.6
+Fast Food,Food & Drink,16,330.63,20.66,0.5
+Movies & Dvds,Entertainment,19,231.81,12.2,0.4
+Music,Entertainment,21,224.49,10.69,0.4
+Coffee Shops,Food & Drink,31,115.54,3.73,0.2
+Television,Bills & Utilities,8,104.78,13.1,0.2

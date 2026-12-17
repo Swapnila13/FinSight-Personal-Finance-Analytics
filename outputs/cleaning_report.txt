@@ -1,0 +1,46 @@
+FINSIGHT - DATA CLEANING REPORT
+==================================================
+Raw file          : personal_transactions_raw.xlsx
+Rows x columns    : 806 x 7
+
+[1] MISSING VALUES
+Missing cells per column:
+date                0
+description         0
+amount              0
+transaction_type    0
+category            0
+account_name        0
+month_raw           0
+Total missing cells: 0
+Rows dropped (missing date / amount / type): 0
+Negative amounts converted to positive: 0
+
+[2] DUPLICATES
+Exact duplicate rows removed: 0
+Rows sharing date + description + amount: 46
+  -> All are card payments: the checking account debit and the card credit of the same payment.
+  -> They are two sides of one transfer, not errors, so they are kept and labelled 'Transfer' (see step 4).
+
+[3] DATES
+Date range        : 2018-01-01 to 2019-09-30
+Months covered    : 21
+Rows where the original 'Month' column disagrees with the date: 0
+
+[4] CATEGORIES
+Rows with a duplicate-meaning category merged: 3
+  'Food & Dining' -> 'Restaurants': 2 rows
+  'Entertainment' -> 'Movies & Dvds': 1 rows
+Categories without a group (shown as 'Other'): none
+Distinct categories after cleaning: 20
+
+Rows by flow type:
+flow_type
+Expense     617
+Transfer    143
+Income       46
+
+[5] RESULT
+Rows in : 806
+Rows out: 806
+Clean file saved to: C:\Users\swapn\Downloads\FinSight (1)\FinSight\data\processed\transactions_clean.csv
